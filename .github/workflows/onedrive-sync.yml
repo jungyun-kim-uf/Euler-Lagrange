@@ -2,6 +2,8 @@ name: OneDrive Auto Sync
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'
 
 permissions:
   contents: write
@@ -20,7 +22,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
-          lfs: true
+          lfs: false
 
       - name: Install Rclone
         run: |
@@ -29,12 +31,30 @@ jobs:
 
       - name: Configure Rclone
         env:
-          RCLONE_CONFIG: ${{ secrets.RCLONE_CONFIG }}
+          RCLONE_SECRET: ${{ secrets.RCLONE_CONFIG }}
         run: |
           umask 077
           mkdir -p ~/.config/rclone
-          printf '%s\n' "$RCLONE_CONFIG" \
+          printf '%s\n' "$RCLONE_SECRET" \
             > ~/.config/rclone/rclone.conf
+
+      - name: Check available disk space
+        run: |
+          df -h
+          du -sh "$GITHUB_WORKSPACE"
+
+      - name: Check OneDrive upload size
+        run: |
+          rclone size \
+            "ufonedrive:GitHub/Euler-Lagrange" \
+            --exclude '**/.git/**' \
+            --exclude '/.github/**' \
+            --exclude '/.gitattributes' \
+            --exclude '/.gitignore' \
+            --exclude '**/obj/**' \
+            --exclude '**/*.out' \
+            --exclude '**/*.swp' \
+            --exclude '**/xyzuniform.fld01'
 
       - name: Download from OneDrive
         run: |
@@ -45,11 +65,29 @@ jobs:
             --exclude '/.github/**' \
             --exclude '/.gitattributes' \
             --exclude '/.gitignore' \
+            --exclude '**/obj/**' \
+            --exclude '**/*.out' \
+            --exclude '**/*.swp' \
+            --exclude '**/xyzuniform.fld01' \
             --transfers 2 \
             --checkers 4 \
             --tpslimit 4 \
             --stats 30s \
             --retries 5
+
+      - name: Check downloaded file sizes
+        run: |
+          df -h
+
+          LARGE_FILES=$(find . \
+            -path './.git' -prune -o \
+            -type f -size +100M -print)
+
+          if [ -n "$LARGE_FILES" ]; then
+            echo "Files exceeding GitHub's 100 MiB limit:"
+            echo "$LARGE_FILES"
+            exit 1
+          fi
 
       - name: Check and commit changes
         run: |
@@ -66,8 +104,10 @@ jobs:
           fi
 
       - name: Push changes
-        run: git push origin main
+        run: |
+          git push origin main
 
       - name: Remove credentials
         if: always()
-        run: rm -f ~/.config/rclone/rclone.conf
+        run: |
+          rm -f ~/.config/rclone/rclone.conf
