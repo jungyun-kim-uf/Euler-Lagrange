@@ -1,0 +1,9 @@
+NEK_SOURCE_ROOT=/blue/bala/jungyun.kim/Source/Nek5000_01_01
+FC=mpif77 -mavx -axcore-avx2 -mcmodel=medium
+FFLAGS= -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source
+FCPP=-fpp
+FR8=-r8 -fpconstant
+FF77=
+CC=mpicc
+CFLAGS=
+PPLIST= MPI UNDERSCORE GLOBAL_LONG_LONG TIMER

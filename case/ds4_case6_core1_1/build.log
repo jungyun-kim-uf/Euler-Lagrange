@@ -1,0 +1,40 @@
+ar -cr libblasLapack.a *.o
+'uniform.usr' -> 'uniform.f'
+mpif77 -mavx -axcore-avx2 -mcmodel=medium  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset6_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset6_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental  -c /blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(18): remark #15009: userf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(2215): remark #15009: laplacian_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1601): remark #15009: get_filename_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1354): remark #15009: get_unique_3df_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1306): remark #15009: get_unique_2ds_z_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1098): remark #15009: get_unique_1dl_x_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(684): remark #15009: usr_injection_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(702): remark #15009: fill_div_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(753): remark #15009: set_outflow_dist_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(918): remark #15009: planar_integrate_xy_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(960): remark #15009: planar_integrate_xz_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1003): remark #15009: planar_integrate_yz_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1066): remark #15009: lagrangian_variable_0_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1136): remark #15009: get_unique_1dl_y_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1173): remark #15009: get_unique_1dl_z_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1210): remark #15009: get_unique_2ds_x_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1258): remark #15009: get_unique_2ds_y_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1480): remark #15009: get_unique_3dp_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1542): remark #15009: get_3df_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1574): remark #15009: get_3df_reverse_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1625): remark #15009: unique_array_1d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1819): remark #15009: dissipation_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1840): remark #15009: production_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1899): remark #15009: transport_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(1958): remark #15009: lambdaci_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(2043): remark #15009: smooth_fld_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.f(2118): remark #15009: gradient_ has been targeted for automatic cpu dispatch
+building libnek5000.a ... done
+mpif77 -mavx -axcore-avx2 -mcmodel=medium  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset6_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset6_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental -o nek5000 /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/drive.f /blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case6_core1_1/uniform.o libnek5000.a -L/lib/intel64 -Wl,--start-group -lmkl_intel_lp64 -lmkl_sequential -lmkl_core -Wl,--end-group,-L/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset6_TS/source -lppiclF -L/blue/bala/jungyun.kim/Source/Nek5000_01_01/3rd_party/blasLapack -lblasLapack -L/blue/bala/jungyun.kim/Source/Nek5000_01_01/3rd_party/gslib/lib -lgs -Wl,--allow-multiple-definition
+
+
+#############################################################
+#                  Compilation successful!                  #
+#############################################################
+   text	   data	    bss	    dec	    hex	filename
+8694293	  71064	5442086688	5450852045	144e566cd	nek5000
+

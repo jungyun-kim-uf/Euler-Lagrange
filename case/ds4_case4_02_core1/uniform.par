@@ -1,0 +1,11 @@
+[GENERAL]
+#startFrom = uniform0.f99999
+#variableDT = yes
+dt = -2.E-3
+#targetcfl = 0.5
+writeinterval = 500
+numsteps = 50000
+
+[VELOCITY]
+density = 1.E0
+viscosity = -370.8588558E0

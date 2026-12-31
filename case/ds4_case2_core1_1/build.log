@@ -1,0 +1,280 @@
+ar -cr libblasLapack.a *.o
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/drive1.f -o obj/drive1.o
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/drive2.f -o obj/drive2.o
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/plan5.f -o obj/plan5.o
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/plan4.f -o obj/plan4.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/plan5.f(2): remark #15009: plan5_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/plan5.f(69): remark #15009: midstep_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f -o obj/bdry.o
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f -o obj/coef.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/plan4.f(99): remark #15009: crespsp_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/drive2.f(85): remark #15009: comment_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/drive2.f(141): remark #15009: setvar_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/plan4.f(438): remark #15009: opadd2cm_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/plan4.f(544): remark #15009: userqtl_scig_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/conduct.f -o obj/conduct.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(2): remark #15009: setlog_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/drive2.f(1225): remark #15009: opcount_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/drive2.f(1711): remark #15009: reset_prop_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f -o obj/connect1.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(1745): remark #15009: ludcmp_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1812): remark #15009: lfalse_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(144): remark #15009: setrzer_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(1695): remark #15009: invmt_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(360): remark #15009: geom1_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/conduct.f(2): remark #15009: cdscal_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/conduct.f(600): remark #15009: cdscal_dg_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(573): remark #15009: bcdirvc_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(1065): remark #15009: area2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/conduct.f(204): remark #15009: convab_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(2): remark #15009: setup_topo_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/conduct.f(230): remark #15009: makeabq_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1923): remark #15009: antimsk1_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/conduct.f(254): remark #15009: makebdq_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(709): remark #15009: bcdirsc_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/conduct.f(517): remark #15009: fwght_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/conduct.f(545): remark #15009: dg_setup_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/conduct.f(580): remark #15009: dg_setup2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(1187): remark #15009: area3_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect2.f -o obj/connect2.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(785): remark #15009: bcneusc_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(669): remark #15009: geodat1_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(799): remark #15009: verify_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1120): remark #15009: nekasgn_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(815): remark #15009: setside_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(822): remark #15009: geom2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1199): remark #15009: bcneutr_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(715): remark #15009: genxyzl_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(1002): remark #15009: volume_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1721): remark #15009: globrot_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(222): remark #15009: setedge_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(1717): remark #15009: lubksb_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect2.f(2): remark #15009: readat_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1001): remark #15009: faceiv_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/coef.f(1810): remark #15009: set_unr_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(552): remark #15009: dsset_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(983): remark #15009: volum0_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f -o obj/dssum.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(1015): remark #15009: crss2d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(1076): remark #15009: facev_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(1092): remark #15009: ifacev_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(1108): remark #15009: facec_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1408): remark #15009: trstax_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect2.f(582): remark #15009: scale_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(1613): remark #15009: setup_mesh_dssum_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1529): remark #15009: ctang2d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(918): remark #15009: faceis_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(889): remark #15009: verrhe_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect1.f(174): remark #15009: initds_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1590): remark #15009: trst3d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1343): remark #15009: trst2d_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/edgec.f -o obj/edgec.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect2.f(629): remark #15009: inrtia_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1820): remark #15009: rzero3_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1781): remark #15009: facec2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(363): remark #15009: vectof_add_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1830): remark #15009: unitvec_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(381): remark #15009: zero_f_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(1938): remark #15009: check_cyclic_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(397): remark #15009: ftovec_0_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/eigsolv.f -o obj/eigsolv.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect2.f(678): remark #15009: volume2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(2014): remark #15009: glcflux_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(416): remark #15009: ftovec_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(434): remark #15009: vectof_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/bdry.f(2056): remark #15009: local_bflux_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(452): remark #15009: ftoveci_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(470): remark #15009: vectofi_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/gauss.f -o obj/gauss.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(566): remark #15009: h1_proj_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f -o obj/genxyz.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/gauss.f(1): remark #15009: lu_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/connect2.f(749): remark #15009: divide_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(488): remark #15009: apply_jt_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f -o obj/navier1.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(531): remark #15009: apply_j_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/gauss.f(62): remark #15009: solve_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(788): remark #15009: gtpp_gs_setup_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/makeq.f -o obj/makeq.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/dssum.f(860): remark #15009: gs_setup_ms_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier0.f -o obj/navier0.o
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier2.f -o obj/navier2.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(2): remark #15009: arcsrf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier0.f(46): remark #15009: dmp_map_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(103): remark #15009: defsrf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier2.f(2): remark #15009: aspect_ratios_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier3.f -o obj/navier3.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(237): remark #15009: zbrent_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(206): remark #15009: zbrac_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier2.f(79): remark #15009: eig2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier2.f(98): remark #15009: quadratic_h_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(167): remark #15009: intrsc_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(324): remark #15009: fnc_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier2.f(175): remark #15009: gradm11_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(351): remark #15009: setdef_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f -o obj/navier4.o
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f -o obj/prepost.o
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(509): remark #15009: ifvchk_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(557): remark #15009: genxyz_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(676): remark #15009: sphsrf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(843): remark #15009: edg3d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1022): remark #15009: gensrf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(322): remark #15009: vlsc3_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(432): remark #15009: hconj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(612): remark #15009: sethmat_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(635): remark #15009: project1_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1234): remark #15009: linquad_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f(251): remark #15009: outfld_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1268): remark #15009: xyzlin_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(911): remark #15009: norm3d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(898): remark #15009: cross_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(884): remark #15009: dot_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(928): remark #15009: crn3d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1117): remark #15009: prjects_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1): remark #15009: plan1_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(851): remark #15009: proj_ortho_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1182): remark #15009: srfind_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f(690): remark #15009: fill_tmp_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1218): remark #15009: ressrf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2274): remark #15009: opamask_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1436): remark #15009: mesh_metrics_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(734): remark #15009: project1_a_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1425): remark #15009: makef_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f(837): remark #15009: mfo_outfld_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1589): remark #15009: dxmax_e_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(958): remark #15009: proj_ortho_full_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1534): remark #15009: dxmin_e_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/genxyz.f(1519): remark #15009: dist_xyzc_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(790): remark #15009: iproj_chk_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(1059): remark #15009: proj_ortho_full_cgs2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f(1632): remark #15009: mfo_outs_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(3212): remark #15009: conv1d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f(1721): remark #15009: mfo_outv_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(3062): remark #15009: set_pnd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(974): remark #15009: proj_ortho_full_mgs_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(3267): remark #15009: conv1_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(1221): remark #15009: laplacep_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier4.f(1329): remark #15009: hypot_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f(444): remark #15009: file2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f(552): remark #15009: rzero4_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f(559): remark #15009: copyx4_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/prepost.f(567): remark #15009: copy4r_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4216): remark #15009: makevis_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f -o obj/speclib.o
+mpif77 -mavx -axcore-avx2 -mcmodel=medium -c  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/map2.f -o obj/map2.o
+'uniform.usr' -> 'uniform.f'
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(838): remark #15009: opbinv1_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(775): remark #15009: opbinv_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(90): remark #15009: zwgl_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2179): remark #15009: convuz_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(155): remark #15009: zwgjd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(258): remark #15009: cdabdtp_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(297): remark #15009: opgrad_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(124): remark #15009: zwgj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4161): remark #15009: wgradm1_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(107): remark #15009: zwgll_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(327): remark #15009: endw2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1548): remark #15009: makebdf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(283): remark #15009: endw1_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(207): remark #15009: zwglj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1463): remark #15009: makeuf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2417): remark #15009: opcolv_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental  -c /blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(479): remark #15009: jacobf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(395): remark #15009: pnormj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2741): remark #15009: opadd2col_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(421): remark #15009: jacg_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2778): remark #15009: opcolv3c_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/map2.f(2): remark #15009: mapelpr_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1639): remark #15009: setab3_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1662): remark #15009: setabbd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(238): remark #15009: zwgljd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1735): remark #15009: setbd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(520): remark #15009: hgj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/map2.f(452): remark #15009: read_map_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(549): remark #15009: hgjd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1775): remark #15009: bdsys_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(573): remark #15009: hglj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(602): remark #15009: hgljd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(630): remark #15009: dgj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2025): remark #15009: normsc_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2082): remark #15009: normvc_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2379): remark #15009: opcolv3_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2246): remark #15009: antimsk_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(673): remark #15009: dgjd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/map2.f(399): remark #15009: set_proc_map_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2484): remark #15009: rotate_cyc_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2663): remark #15009: opcolv2c_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(711): remark #15009: dglj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2702): remark #15009: opcolv2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(2984): remark #15009: mapwp_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4107): remark #15009: setproj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(3344): remark #15009: conv1no_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/map2.f(118): remark #15009: get_map_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(754): remark #15009: dgljd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(3422): remark #15009: conv1rk_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(800): remark #15009: dgll_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(875): remark #15009: pnleg_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(835): remark #15009: hgll_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(907): remark #15009: pndleg_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(856): remark #15009: hgl_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(934): remark #15009: dgllgl_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/map2.f(125): remark #15009: get_vert_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(3507): remark #15009: velconvv_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(969): remark #15009: dgljgj_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(3583): remark #15009: frkconvv_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/map2.f(153): remark #15009: get_vert_map_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(1023): remark #15009: dgljgjd_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(1076): remark #15009: iglm_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/map2.f(651): remark #15009: assign_gllnid_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(1101): remark #15009: igllm_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(1126): remark #15009: igjm_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(3658): remark #15009: conv1rk2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/speclib.f(1152): remark #15009: igljm_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(3780): remark #15009: frkconvv2_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(18): remark #15009: userf_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(2213): remark #15009: laplacian_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1889): remark #15009: velchar_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4132): remark #15009: set_pndoi_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4390): remark #15009: explstrs_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4540): remark #15009: expl_strs_e_2d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1599): remark #15009: get_filename_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1352): remark #15009: get_unique_3df_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4461): remark #15009: expl_strs_e_3d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1304): remark #15009: get_unique_2ds_z_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4702): remark #15009: get_dgll_ptr_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1096): remark #15009: get_unique_1dl_x_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4633): remark #15009: gradl_rst_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(682): remark #15009: usr_injection_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(4746): remark #15009: gen_dgll_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Source/Nek5000_01_01/core/navier1.f(1807): remark #15009: tauinit_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(700): remark #15009: fill_div_ has been targeted for automatic cpu dispatch
+building libnek5000.a ... /blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(751): remark #15009: set_outflow_dist_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(916): remark #15009: planar_integrate_xy_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(958): remark #15009: planar_integrate_xz_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1001): remark #15009: planar_integrate_yz_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1064): remark #15009: lagrangian_variable_0_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1134): remark #15009: get_unique_1dl_y_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1171): remark #15009: get_unique_1dl_z_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1208): remark #15009: get_unique_2ds_x_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1256): remark #15009: get_unique_2ds_y_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1478): remark #15009: get_unique_3dp_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1540): remark #15009: get_3df_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1572): remark #15009: get_3df_reverse_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1623): remark #15009: unique_array_1d_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1817): remark #15009: dissipation_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1838): remark #15009: production_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1897): remark #15009: transport_ has been targeted for automatic cpu dispatch
+done
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(1956): remark #15009: lambdaci_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(2041): remark #15009: smooth_fld_ has been targeted for automatic cpu dispatch
+/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.f(2116): remark #15009: gradient_ has been targeted for automatic cpu dispatch
+mpif77 -mavx -axcore-avx2 -mcmodel=medium  -O2  -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -fpp -r8 -fpconstant   -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -DMPI -DUNDERSCORE -DGLOBAL_LONG_LONG -DTIMER -I/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1 -I/blue/bala/jungyun.kim/Source/Nek5000_01_01/core -I./ -I /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/experimental -o nek5000 /blue/bala/jungyun.kim/Source/Nek5000_01_01/core/drive.f /blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/new/ds4_case2_core1_1/uniform.o libnek5000.a -L/lib/intel64 -Wl,--start-group -lmkl_intel_lp64 -lmkl_sequential -lmkl_core -Wl,--end-group,-L/blue/bala/jungyun.kim/Self_Induced_Perturbation/sic_new/particle_1000/EL/ppiclF_ds4_EL_dataset2_TS/source -lppiclF -L/blue/bala/jungyun.kim/Source/Nek5000_01_01/3rd_party/blasLapack -lblasLapack -L/blue/bala/jungyun.kim/Source/Nek5000_01_01/3rd_party/gslib/lib -lgs -Wl,--allow-multiple-definition
+
+
+#############################################################
+#                  Compilation successful!                  #
+#############################################################
+   text	   data	    bss	    dec	    hex	filename
+8694293	  71064	5442086688	5450852045	144e566cd	nek5000
+
